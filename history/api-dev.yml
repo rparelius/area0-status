@@ -1,7 +1,7 @@
 url: https://app.dev.area0.co/v1/tenants/lookup?slug=acme
 status: up
 code: 200
-responseTime: 371
-lastUpdated: 2026-12-05T04:03:52.360Z
+responseTime: 315
+lastUpdated: 2026-12-06T03:41:12.005Z
 startTime: 2026-11-12T17:39:10.291Z
 generator: Upptime <https://github.com/upptime/upptime>
