@@ -1,7 +1,7 @@
 url: https://auth.app.dev.area0.co/auth/realms/tenant-bf484197-176f-4e02-b65c-c431898974b3/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 149
-lastUpdated: 2026-12-14T10:28:41.318Z
+responseTime: 99
+lastUpdated: 2026-12-15T16:24:36.695Z
 startTime: 2026-11-14T02:26:38.140Z
 generator: Upptime <https://github.com/upptime/upptime>
